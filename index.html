@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hakan SUNA Studio Suite PRO — Resmi İndirme Merkezi</title>
+    <style>
+        :root {
+            --bg-navy: #0b1320;
+            --top-navy: #111d30;
+            --card-navy: #182842;
+            --card-hover: #203556;
+            --gold: #f0b92d;
+            --gold-hover: #ffca45;
+            --text-light: #f0f4fa;
+            --text-muted: #a5b4cd;
+            --border-blue: #2d4673;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: var(--bg-navy); color: var(--text-light); line-height: 1.6; }
+        header {
+            background-color: var(--top-navy);
+            border-bottom: 2px solid var(--border-blue);
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .brand { display: flex; align-items: center; gap: 14px; }
+        .logo-box {
+            width: 46px; height: 46px; border: 2px solid var(--gold);
+            border-radius: 12px; display: flex; align-items: center; justify-content: center;
+            font-weight: 800; font-size: 20px; color: var(--gold); background: var(--bg-navy);
+        }
+        .brand h1 { font-size: 20px; color: var(--gold); letter-spacing: 0.5px; }
+        .brand p { font-size: 12px; color: var(--text-muted); }
+        .lang-btn {
+            background: #1e3a69; color: #fff; border: 1px solid var(--border-blue);
+            padding: 9px 18px; border-radius: 10px; font-weight: bold; cursor: pointer; transition: 0.2s;
+        }
+        .lang-btn:hover { background: #294d8a; }
+
+        .hero {
+            text-align: center;
+            padding: 55px 8% 40px;
+            background: radial-gradient(circle at top, #182c4d 0%, var(--bg-navy) 70%);
+        }
+        .badge {
+            display: inline-block; background: rgba(240, 185, 45, 0.14); color: var(--gold);
+            border: 1px solid var(--gold); padding: 5px 14px; border-radius: 20px;
+            font-size: 12px; font-weight: bold; margin-bottom: 16px;
+        }
+        .hero h2 { font-size: 34px; margin-bottom: 14px; }
+        .hero p { max-width: 740px; margin: 0 auto 28px; color: var(--text-muted); font-size: 16px; }
+        .suite-btn {
+            display: inline-block; background: var(--gold); color: #0b1320;
+            text-decoration: none; font-weight: 800; font-size: 16px;
+            padding: 15px 32px; border-radius: 12px; transition: 0.2s;
+            box-shadow: 0 6px 20px rgba(240, 185, 45, 0.25);
+        }
+        .suite-btn:hover { background: var(--gold-hover); transform: translateY(-2px); }
+
+        .container { max-width: 1180px; margin: 0 auto; padding: 30px 24px 60px; }
+        .section-title { text-align: center; font-size: 24px; color: var(--gold); margin-bottom: 8px; }
+        .section-sub { text-align: center; color: var(--text-muted); font-size: 14px; margin-bottom: 34px; }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 22px; }
+        .card {
+            background: var(--card-navy); border: 1px solid var(--border-blue);
+            border-radius: 14px; padding: 24px; display: flex; flex-direction: column;
+            justify-content: space-between; transition: 0.2s;
+        }
+        .card:hover { background: var(--card-hover); transform: translateY(-3px); }
+        .card h3 { font-size: 18px; margin-bottom: 10px; color: #fff; }
+        .card p { font-size: 13.5px; color: var(--text-muted); margin-bottom: 18px; }
+        .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 20px; }
+        .tag {
+            background: rgba(255, 255, 255, 0.06); color: #cbd5e1;
+            font-size: 11px; padding: 4px 10px; border-radius: 6px;
+        }
+        .dl-btn {
+            display: block; text-align: center; text-decoration: none; color: #fff;
+            font-weight: bold; font-size: 14px; padding: 12px; border-radius: 10px;
+            transition: 0.2s; border: 1px solid rgba(255,255,255,0.18);
+        }
+        .dl-btn:hover { filter: brightness(1.15); }
+
+        .trust-box {
+            margin-top: 50px; background: var(--top-navy); border: 1px solid var(--border-blue);
+            border-radius: 14px; padding: 28px;
+        }
+        .trust-box h3 { color: var(--gold); margin-bottom: 12px; font-size: 19px; }
+        .trust-box ul { margin-left: 20px; color: var(--text-muted); font-size: 14px; }
+        .trust-box li { margin-bottom: 8px; }
+
+        footer {
+            background: var(--top-navy); border-top: 1px solid var(--border-blue);
+            text-align: center; padding: 24px; color: var(--text-muted); font-size: 13px;
+        }
+        footer a { color: var(--gold); text-decoration: none; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="brand">
+        <div class="logo-box">HS</div>
+        <div>
+            <h1>HAKAN SUNA STUDIO SUITE PRO</h1>
+            <p id="hdrSub">6 Profesyonel Masaüstü Yazılımı — %100 Ücretsiz & Çevrimdışı</p>
+        </div>
+    </div>
+    <button class="lang-btn" id="btnLang" onclick="toggleLang()">Language: EN</button>
+</header>
+
+<section class="hero">
+    <div class="badge" id="heroBadge">★ 14 DİL DESTEKLİ • REKLAMSIZ • KURULUMSUZ TAŞINABİLİR SÜRÜM</div>
+    <h2 id="heroTitle">Tüm Profesyonel Araçlar Tek Merkezde</h2>
+    <p id="heroDesc">Okul törenlerinden video ve ses prodüksiyonuna, PDF düzenlemeden çoklu e-posta yönetimine kadar 6 bağımsız masaüstü yazılımını ister tek tek ister tek merkezli Başlatıcı (Launcher) ile indirin.</p>
+    <a class="suite-btn" id="btnAllSuite" href="https://github.com">
+        ⬇ Tüm Paketi İndir (Launcher + 6 Uygulama .ZIP)
+    </a>
+</section>
+
+<div class="container">
+    <h2 class="section-title" id="secTitle">Tekli Uygulama Paketleri</h2>
+    <p class="section-sub" id="secSub">Sadece ihtiyacınız olan yazılımı tek tıkla bağımsız .ZIP paketi olarak indirebilirsiniz.</p>
+
+    <div class="grid">
+        <div class="card">
+            <div>
+                <h3 id="c1Title">1. MaestroPlay — Müzik & Tören Oynatıcı</h3>
+                <p id="c1Desc">Okul törenleri, marşlar, zil yönetimi ve profesyonel sahne ses kontrolü için özel tasarlanmış akıllı oynatıcı.</p>
+                <div class="tags"><span class="tag">14 Dil</span><span class="tag">Tören & Sahne</span><span class="tag">Windows EXE</span></div>
+            </div>
+            <a class="dl-btn" style="background:#b47312" href="https://github.com" id="b1">⬇ MaestroPlay İndir (.ZIP)</a>
+        </div>
+
+        <div class="card">
+            <div>
+                <h3 id="c2Title">2. Medya Stüdyosu PRO — Video & AI HD</h3>
+                <p id="c2Desc">Video format dönüştürme, bölüm kapaklı birleştirme, sahne kesme, eski ses restorasyonu ve Yapay Zeka 2x HD.</p>
+                <div class="tags"><span class="tag">14 Dil</span><span class="tag">FFmpeg & AI HD</span><span class="tag">Windows EXE</span></div>
+            </div>
+            <a class="dl-btn" style="background:#0273af" href="https://github.com" id="b2">⬇ Medya Stüdyosu İndir (.ZIP)</a>
+        </div>
+
+        <div class="card">
+            <div>
+                <h3 id="c3Title">3. NotDefterim Masaüstü PRO</h3>
+                <p id="c3Desc">Renkli kartlar, gizli kasa, çöp kutusu, anlık arama ve otomatik yerel yedekleme sunan akıllı masaüstü not defteri.</p>
+                <div class="tags"><span class="tag">14 Dil</span><span class="tag">Otomatik Kayıt</span><span class="tag">Windows EXE</span></div>
+            </div>
+            <a class="dl-btn" style="background:#0f7d5f" href="https://github.com" id="b3">⬇ NotDefterim İndir (.ZIP)</a>
+        </div>
+
+        <div class="card">
+            <div>
+                <h3 id="c4Title">4. OfisCep & PDF Stüdyosu PRO</h3>
+                <p id="c4Desc">Evrak kasası, tarif & kitap arşivi, ZIP yedek açıcı, tam ekran PDF düzenleme ve akıllı görsel arka plan silici.</p>
+                <div class="tags"><span class="tag">14 Dil</span><span class="tag">Evrak & Arka Plan Silici</span><span class="tag">Windows EXE</span></div>
+            </div>
+            <a class="dl-btn" style="background:#c35a19" href="https://github.com" id="b4">⬇ OfisCep PRO İndir (.ZIP)</a>
+        </div>
+
+        <div class="card">
+            <div>
+                <h3 id="c5Title">5. PDF Stüdyosu PRO</h3>
+                <p id="c5Desc">PDF sayfaları üzerine doğrudan yazı yazma, beyaz kutu ile düzeltme, imza ekleme, birleştirme ve şifreleme aracı.</p>
+                <div class="tags"><span class="tag">14 Dil</span><span class="tag">PDF Editör & İmza</span><span class="tag">Windows EXE</span></div>
+            </div>
+            <a class="dl-btn" style="background:#af2a3e" href="https://github.com" id="b5">⬇ PDF Stüdyosu İndir (.ZIP)</a>
+        </div>
+
+        <div class="card">
+            <div>
+                <h3 id="c6Title">6. Posta Stüdyosu PRO</h3>
+                <p id="c6Desc">Çoklu Gmail ve Hotmail/Outlook hesaplarını tek ekrandan yönetme, anlık bildirim, hızlı yanıt ve ek indirme istemcisi.</p>
+                <div class="tags"><span class="tag">14 Dil</span><span class="tag">Gmail & Outlook</span><span class="tag">Windows EXE</span></div>
+            </div>
+            <a class="dl-btn" style="background:#5c41af" href="https://github.com" id="b6">⬇ Posta Stüdyosu İndir (.ZIP)</a>
+        </div>
+    </div>
+
+    <div class="trust-box">
+        <h3 id="trustTitle">🛡️ Yasal Uyarı, Gizlilik ve %100 Güvenlik Beyanı</h3>
+        <ul id="trustList">
+            <li><strong>%100 Temiz & Çevrimdışı:</strong> Tüm yazılımlarımız zararlı kod içermez, reklam barındırmaz ve kişisel verilerinizi/dosyalarınızı hiçbir sunucuya göndermez.</li>
+            <li><strong>Kurulumsuz Taşınabilir Yapı:</strong> İndirdiğiniz ZIP dosyasını klasöre çıkartıp doğrudan <code>.exe</code> dosyasına çift tıklayarak çalıştırabilirsiniz.</li>
+            <li><strong>Windows SmartScreen Bilgilendirmesi:</strong> Bağımsız geliştirici yazılımlarında ücretli dijital sertifika bulunmadığı için Windows ilk açılışta mavi uyarı penceresi gösterebilir. <em>"Ek Bilgi (More info) → Yine de Çalıştır (Run anyway)"</em> seçeneğine tıklayarak güvenle başlatabilirsiniz.</li>
+        </ul>
+    </div>
+</div>
+
+<footer>
+    © 2026 <strong>Hakan SUNA</strong> — Tüm Hakları Saklıdır. Bireysel ve eğitim amaçlı kullanım için tamamen ücretsizdir.<br>
+    Gönüllü Destek, Görüş & Önerileriniz İçin: <a href="mailto:34.hakansuna@gmail.com">34.hakansuna@gmail.com</a>
+</footer>
+
+<script>
+    let isEn = false;
+    function toggleLang() {
+        isEn = !isEn;
+        document.getElementById('btnLang').innerText = isEn ? 'Dil: TR' : 'Language: EN';
+        document.getElementById('hdrSub').innerText = isEn ? '6 Professional Desktop Applications — 100% Free & Offline' : '6 Profesyonel Masaüstü Yazılımı — %100 Ücretsiz & Çevrimdışı';
+        document.getElementById('heroBadge').innerText = isEn ? '★ 14 LANGUAGES • AD-FREE • PORTABLE WINDOWS EDITION' : '★ 14 DİL DESTEKLİ • REKLAMSIZ • KURULUMSUZ TAŞINABİLİR SÜRÜM';
+        document.getElementById('heroTitle').innerText = isEn ? 'All Professional Tools in One Hub' : 'Tüm Profesyonel Araçlar Tek Merkezde';
+        document.getElementById('heroDesc').innerText = isEn ? 'Download 6 independent desktop tools individually or together in one unified Launcher hub.' : 'Okul törenlerinden video ve ses prodüksiyonuna, PDF düzenlemeden çoklu e-posta yönetimine kadar 6 bağımsız masaüstü yazılımını ister tek tek ister tek merkezli Başlatıcı (Launcher) ile indirin.';
+        document.getElementById('btnAllSuite').innerText = isEn ? '⬇ Download Full Suite (Launcher + 6 Apps .ZIP)' : '⬇ Tüm Paketi İndir (Launcher + 6 Uygulama .ZIP)';
+        document.getElementById('secTitle').innerText = isEn ? 'Individual Application Packages' : 'Tekli Uygulama Paketleri';
+        document.getElementById('secSub').innerText = isEn ? 'Download only the tool you need as a standalone portable .ZIP package.' : 'Sadece ihtiyacınız olan yazılımı tek tıkla bağımsız .ZIP paketi olarak indirebilirsiniz.';
+    }
+</script>
+
+</body>
+</html>
